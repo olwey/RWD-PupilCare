@@ -77,8 +77,12 @@ footer a {
 .btn-outline-primary {
   --bs-btn-color: var(--pupilcare-cta);
   --bs-btn-border-color: var(--pupilcare-cta);
+  --bs-btn-hover-color: #fff;
   --bs-btn-hover-bg: var(--pupilcare-cta);
   --bs-btn-hover-border-color: var(--pupilcare-cta);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--pupilcare-cta);
+  --bs-btn-active-border-color: var(--pupilcare-cta);
 }
 
 .btn-primary:hover,
