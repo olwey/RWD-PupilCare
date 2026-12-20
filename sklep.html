@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sklep — PupilCare</title>
-  <meta name="description" content="Akcesoria spacerowe, pakiety spacerów i kursy online dla opiekunów psów w sklepie PupilCare.">
-  <meta property="og:title" content="Sklep — PupilCare">
-  <meta property="og:description" content="Akcesoria spacerowe, pakiety spacerów i kursy online dla opiekunów psów w sklepie PupilCare.">
+  <title>Sklep i usługi — PupilCare</title>
+  <meta name="description" content="Zarezerwuj codzienne spacery, pakiety opieki, kursy online oraz akcesoria spacerowe dla swojego psa w sklepie PupilCare.">
+  <meta property="og:title" content="Sklep i usługi — PupilCare">
+  <meta property="og:description" content="Spacery z opiekunem, pakiety spacerowe oraz sprawdzone akcesoria dla psów w PupilCare.">
   <meta property="og:type" content="website">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -55,7 +55,8 @@
         </ol>
       </nav>
 
-      <h1 class="mb-4">Sklep PupilCare</h1>
+      <h1 class="mb-2">Sklep i rezerwacja spacerów</h1>
+      <p class="mb-4">Wybierz usługę opieki dopasowaną do Twojego psa lub dobierz praktyczne akcesoria na wspólne wyjścia.</p>
 
       <div class="row g-4">
         <!-- Pasek filtrów (na telefonie zwijany) -->
@@ -72,8 +73,8 @@
                   <fieldset class="mb-4">
                     <legend class="h6 mb-2">Kategoria</legend>
                     <div class="form-check mb-2">
-                      <input class="form-check-input" type="checkbox" id="catAkcesoria" name="kategoria" value="akcesoria">
-                      <label class="form-check-label" for="catAkcesoria">Akcesoria spacerowe</label>
+                      <input class="form-check-input" type="checkbox" id="catSpacery" name="kategoria" value="spacery">
+                      <label class="form-check-label" for="catSpacery">Spacery i opieka</label>
                     </div>
                     <div class="form-check mb-2">
                       <input class="form-check-input" type="checkbox" id="catPakiety" name="kategoria" value="pakiety">
@@ -84,8 +85,8 @@
                       <label class="form-check-label" for="catKursy">Kursy online</label>
                     </div>
                     <div class="form-check">
-                      <input class="form-check-input" type="checkbox" id="catZestawy" name="kategoria" value="zestawy">
-                      <label class="form-check-label" for="catZestawy">Zestawy</label>
+                      <input class="form-check-input" type="checkbox" id="catAkcesoria" name="kategoria" value="akcesoria">
+                      <label class="form-check-label" for="catAkcesoria">Akcesoria spacerowe</label>
                     </div>
                   </fieldset>
 
@@ -99,22 +100,22 @@
                   </div>
 
                   <fieldset class="mb-4">
-                    <legend class="h6 mb-2">Rozmiar / Format</legend>
+                    <legend class="h6 mb-2">Czas / Rozmiar</legend>
                     <div class="form-check mb-2">
-                      <input class="form-check-input" type="checkbox" id="sizeS" name="cecha" value="s">
-                      <label class="form-check-label" for="sizeS">Rozmiar S</label>
+                      <input class="form-check-input" type="checkbox" id="opt30" name="cecha" value="30min">
+                      <label class="form-check-label" for="opt30">Spacer 30 min</label>
                     </div>
                     <div class="form-check mb-2">
-                      <input class="form-check-input" type="checkbox" id="sizeM" name="cecha" value="m">
-                      <label class="form-check-label" for="sizeM">Rozmiar M</label>
+                      <input class="form-check-input" type="checkbox" id="opt45" name="cecha" value="45min">
+                      <label class="form-check-label" for="opt45">Spacer 45 min</label>
                     </div>
                     <div class="form-check mb-2">
-                      <input class="form-check-input" type="checkbox" id="sizeL" name="cecha" value="l">
-                      <label class="form-check-label" for="sizeL">Rozmiar L</label>
+                      <input class="form-check-input" type="checkbox" id="opt60" name="cecha" value="60min">
+                      <label class="form-check-label" for="opt60">Spacer 60 min</label>
                     </div>
                     <div class="form-check">
-                      <input class="form-check-input" type="checkbox" id="formatOnline" name="cecha" value="online">
-                      <label class="form-check-label" for="formatOnline">Online / Usługa</label>
+                      <input class="form-check-input" type="checkbox" id="optAkcesoria" name="cecha" value="akcesoria">
+                      <label class="form-check-label" for="optAkcesoria">Rozmiar S / M / L</label>
                     </div>
                   </fieldset>
 
@@ -128,10 +129,10 @@
           </div>
         </aside>
 
-        <!-- Siatka produktów -->
-        <section class="col-12 col-lg-9" aria-label="Lista produktów">
+        <!-- Siatka produktów i usług -->
+        <section class="col-12 col-lg-9" aria-label="Lista usług i produktów">
           <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
-            <p class="mb-0">Znaleziono <strong>6 produktów</strong></p>
+            <p class="mb-0">Znaleziono <strong>6 pozycji</strong></p>
             <div class="d-flex align-items-center gap-2">
               <label for="sortProducts" class="form-label mb-0 text-nowrap">Sortuj:</label>
               <select id="sortProducts" class="form-select">
@@ -144,6 +145,70 @@
           </div>
 
           <div class="row g-4">
+            <!-- 1. Główna usługa: spacer -->
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card h-100">
+                <img src="img/blog-spacery.jpg" class="card-img-top shop-thumb" alt="Codzienny spacer z opiekunem">
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="mb-2">
+                    <span class="badge shop-badge">Najczęściej wybierane</span>
+                  </div>
+                  <h3 class="h5 card-title">Codzienny spacer (45 min)</h3>
+                  <p class="mb-3"><strong class="h6 mb-0">55 zł</strong></p>
+                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
+                </div>
+              </article>
+            </div>
+
+            <!-- 2. Pakiet spacerów -->
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card h-100">
+                <img src="img/blog-spacery.jpg" class="card-img-top shop-thumb" alt="Pakiet 5 spacerów z opiekunem">
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="mb-2">
+                    <span class="badge shop-badge">Promocja</span>
+                  </div>
+                  <h3 class="h5 card-title">Pakiet 5 spacerów (45 min)</h3>
+                  <p class="mb-3">
+                    <strong class="h6 mb-0">220 zł</strong>
+                    <del class="small text-muted ms-1">275 zł</del>
+                  </p>
+                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
+                </div>
+              </article>
+            </div>
+
+            <!-- 3. Spacer zapoznawczy -->
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card h-100">
+                <img src="img/blog-spacery.jpg" class="card-img-top shop-thumb" alt="Jednorazowy spacer zapoznawczy z opiekunem">
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="mb-2">
+                    <span class="badge shop-badge">Usługa</span>
+                  </div>
+                  <h3 class="h5 card-title">Spacer zapoznawczy (30 min)</h3>
+                  <p class="mb-3"><strong class="h6 mb-0">49 zł</strong></p>
+                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
+                </div>
+              </article>
+            </div>
+
+            <!-- 4. Dodatek: kurs -->
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card h-100">
+                <img src="img/blog-wech.jpg" class="card-img-top shop-thumb" alt="Mata węchowa i przewodnik online">
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="mb-2">
+                    <span class="badge shop-badge">Kurs</span>
+                  </div>
+                  <h3 class="h5 card-title">Kurs: spacer węchowy online</h3>
+                  <p class="mb-3"><strong class="h6 mb-0">89 zł</strong></p>
+                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
+                </div>
+              </article>
+            </div>
+
+            <!-- 5. Dodatek: szelki -->
             <div class="col-12 col-md-6 col-xl-4">
               <article class="card h-100">
                 <img src="img/blog-szelki.jpg" class="card-img-top shop-thumb" alt="Szelki guard spacerowe dla psa">
@@ -161,74 +226,19 @@
               </article>
             </div>
 
-            <div class="col-12 col-md-6 col-xl-4">
-              <article class="card h-100">
-                <img src="img/blog-spacery.jpg" class="card-img-top shop-thumb" alt="Pakiet 5 spacerów z opiekunem">
-                <div class="card-body d-flex flex-column p-4">
-                  <div class="mb-2">
-                    <span class="badge shop-badge">Usługa</span>
-                  </div>
-                  <h3 class="h5 card-title">Pakiet 5 spacerów (45 min)</h3>
-                  <p class="mb-3"><strong class="h6 mb-0">220 zł</strong></p>
-                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
-                </div>
-              </article>
-            </div>
-
-            <div class="col-12 col-md-6 col-xl-4">
-              <article class="card h-100">
-                <img src="img/blog-wech.jpg" class="card-img-top shop-thumb" alt="Mata węchowa i przewodnik online">
-                <div class="card-body d-flex flex-column p-4">
-                  <div class="mb-2">
-                    <span class="badge shop-badge">Kurs</span>
-                  </div>
-                  <h3 class="h5 card-title">Kurs: spacer węchowy online</h3>
-                  <p class="mb-3"><strong class="h6 mb-0">89 zł</strong></p>
-                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
-                </div>
-              </article>
-            </div>
-
+            <!-- 6. Dodatek: zestaw -->
             <div class="col-12 col-md-6 col-xl-4">
               <article class="card h-100">
                 <img src="img/blog-deszcz.jpg" class="card-img-top shop-thumb" alt="Zestaw do czyszczenia łap po deszczu">
                 <div class="card-body d-flex flex-column p-4">
                   <div class="mb-2">
-                    <span class="badge shop-badge">Promocja</span>
+                    <span class="badge shop-badge">Akcesoria</span>
                   </div>
                   <h3 class="h5 card-title">Zestaw łapy po deszczu</h3>
                   <p class="mb-3">
                     <strong class="h6 mb-0">65 zł</strong>
                     <del class="small text-muted ms-1">79 zł</del>
                   </p>
-                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
-                </div>
-              </article>
-            </div>
-
-            <div class="col-12 col-md-6 col-xl-4">
-              <article class="card h-100">
-                <img src="img/blog-szelki.jpg" class="card-img-top shop-thumb" alt="Smycz przepinana 3 m z miękką taśmą">
-                <div class="card-body d-flex flex-column p-4">
-                  <div class="mb-2">
-                    <span class="badge shop-badge">Nowość</span>
-                  </div>
-                  <h3 class="h5 card-title">Smycz przepinana 3 m</h3>
-                  <p class="mb-3"><strong class="h6 mb-0">99 zł</strong></p>
-                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
-                </div>
-              </article>
-            </div>
-
-            <div class="col-12 col-md-6 col-xl-4">
-              <article class="card h-100">
-                <img src="img/blog-spacery.jpg" class="card-img-top shop-thumb" alt="Jednorazowy spacer zapoznawczy z opiekunem">
-                <div class="card-body d-flex flex-column p-4">
-                  <div class="mb-2">
-                    <span class="badge shop-badge">Usługa</span>
-                  </div>
-                  <h3 class="h5 card-title">Spacer zapoznawczy (30 min)</h3>
-                  <p class="mb-3"><strong class="h6 mb-0">49 zł</strong></p>
                   <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
                 </div>
               </article>
