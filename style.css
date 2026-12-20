@@ -87,6 +87,8 @@ footer a {
   background-color: var(--pupilcare-primary);
   border-color: var(--pupilcare-primary);
   color: #fff;
+  --bs-btn-active-bg: var(--pupilcare-primary);
+  --bs-btn-active-border-color: var(--pupilcare-primary);
 }
 
 .card {
