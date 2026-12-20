@@ -1,86 +1,269 @@
-<!doctype html> 
+<!doctype html>
 <html lang="pl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PupilCare — Rezerwacja spacerów i opieki nad psami</title>
-  <meta name="description" content="PupilCare ułatwia rezerwację spacerów z psami pod nieobecność właściciela.">
-
-  <meta property="og:title" content="PupilCare — Rezerwacja spacerów i opieki nad zwierzętami">
-  <meta property="og:description" content="Sprawdzeni opiekunowie, spacery dopasowane do psa i wygodna rezerwacja online.">
-  <meta property="og:image" content="https://olwey.github.io/RWD-PupilCare/img/hero-pupilcare.jpg">
+  <title>Sklep — PupilCare</title>
+  <meta name="description" content="Akcesoria spacerowe, pakiety spacerów i kursy online dla opiekunów psów w sklepie PupilCare.">
+  <meta property="og:title" content="Sklep — PupilCare">
+  <meta property="og:description" content="Akcesoria spacerowe, pakiety spacerów i kursy online dla opiekunów psów w sklepie PupilCare.">
+  <meta property="og:type" content="website">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
-
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="style.css" rel="stylesheet">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "PupilCare",
-    "url": "https://olwey.github.io/RWD-PupilCare/",
-    "email": "kontakt@pupilcare.pl",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "ul. Przyrodnicza 12",
-      "addressLocality": "Warszawa",
-      "postalCode": "03-289",
-      "addressCountry": "PL"
-    }
-  }
-  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <nav class="navbar navbar-expand-lg">
-      <div class="container">
-        <a class="navbar-brand" href="index.html">PupilCare</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Przełącz nawigację">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="mainNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link" href="sklep.html">Rezerwacja</a></li>
-            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
-            <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-  </header>
-
-
-
-  
-<main>
-
-  
-</main>
-
-
-
-  
-
-<footer class="py-4">
+  <nav class="navbar navbar-expand-lg">
     <div class="container">
-      <div class="row align-items-center gy-3">
-        <div class="col-12 col-md-6">
-          <p class="mb-1"><strong>PupilCare</strong> - rezerwacja spacerów i opieki nad psami.</p>
-          <p class="mb-0 small">Kontakt: <a class="text-decoration-none" href="mailto:kontakt@pupilcare.pl">kontakt@pupilcare.pl</a></p>
-        </div>
-        <div class="col-12 col-md-6 text-md-end">
-          <ul class="list-inline mb-2">
-            <li class="list-inline-item"><a class="text-decoration-none" href="sklep.html">Rezerwacja</a></li>
-            <li class="list-inline-item"><a class="text-decoration-none" href="blog.html">Blog</a></li>
-            <li class="list-inline-item"><a class="text-decoration-none" href="kontakt.html">Kontakt</a></li>
-            <li class="list-inline-item"><a class="text-decoration-none" href="polityka-prywatnosci.html">Polityka prywatności</a></li>
-          </ul>
-          <p class="mb-0 small">&copy; 2026 PupilCare. Wszelkie prawa zastrzeżone.</p>
-        </div>
+      <a class="navbar-brand" href="index.html">PupilCare</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Przełącz nawigację">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="sklep.html">Sklep</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="konto.html" aria-label="Konto">
+              <i class="bi bi-person" aria-hidden="true"></i>
+              <span class="visually-hidden">Konto</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link d-inline-flex align-items-center gap-1" href="koszyk.html" aria-label="Koszyk">
+              <i class="bi bi-cart" aria-hidden="true"></i>
+              <span class="visually-hidden">Koszyk</span>
+              <span class="badge shop-nav-badge">2</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <nav aria-label="Okruszki" class="mb-3">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Strona główna</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Sklep</li>
+        </ol>
+      </nav>
+
+      <h1 class="mb-4">Sklep PupilCare</h1>
+
+      <div class="row g-4">
+        <!-- Pasek filtrów (na telefonie zwijany) -->
+        <aside class="col-12 col-lg-3">
+          <button class="btn btn-outline-primary w-100 d-lg-none mb-3" type="button" data-bs-toggle="collapse" data-bs-target="#shopFilters" aria-expanded="false" aria-controls="shopFilters">
+            <i class="bi bi-funnel me-2" aria-hidden="true"></i>Filtry
+          </button>
+
+          <div class="collapse d-lg-block" id="shopFilters">
+            <div class="card">
+              <div class="card-body p-4">
+                <h2 class="h5 mb-3">Filtry</h2>
+                <form action="sklep.html" method="get">
+                  <fieldset class="mb-4">
+                    <legend class="h6 mb-2">Kategoria</legend>
+                    <div class="form-check mb-2">
+                      <input class="form-check-input" type="checkbox" id="catAkcesoria" name="kategoria" value="akcesoria">
+                      <label class="form-check-label" for="catAkcesoria">Akcesoria spacerowe</label>
+                    </div>
+                    <div class="form-check mb-2">
+                      <input class="form-check-input" type="checkbox" id="catPakiety" name="kategoria" value="pakiety">
+                      <label class="form-check-label" for="catPakiety">Pakiety spacerów</label>
+                    </div>
+                    <div class="form-check mb-2">
+                      <input class="form-check-input" type="checkbox" id="catKursy" name="kategoria" value="kursy">
+                      <label class="form-check-label" for="catKursy">Kursy online</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="catZestawy" name="kategoria" value="zestawy">
+                      <label class="form-check-label" for="catZestawy">Zestawy</label>
+                    </div>
+                  </fieldset>
+
+                  <div class="mb-4">
+                    <label for="priceRange" class="form-label h6 d-block mb-2">Cena do: 300 zł</label>
+                    <input type="range" class="form-range" id="priceRange" name="cena_max" min="30" max="300" step="10" value="300">
+                    <div class="d-flex justify-content-between small text-muted">
+                      <span>30 zł</span>
+                      <span>300 zł</span>
+                    </div>
+                  </div>
+
+                  <fieldset class="mb-4">
+                    <legend class="h6 mb-2">Rozmiar / Format</legend>
+                    <div class="form-check mb-2">
+                      <input class="form-check-input" type="checkbox" id="sizeS" name="cecha" value="s">
+                      <label class="form-check-label" for="sizeS">Rozmiar S</label>
+                    </div>
+                    <div class="form-check mb-2">
+                      <input class="form-check-input" type="checkbox" id="sizeM" name="cecha" value="m">
+                      <label class="form-check-label" for="sizeM">Rozmiar M</label>
+                    </div>
+                    <div class="form-check mb-2">
+                      <input class="form-check-input" type="checkbox" id="sizeL" name="cecha" value="l">
+                      <label class="form-check-label" for="sizeL">Rozmiar L</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="formatOnline" name="cecha" value="online">
+                      <label class="form-check-label" for="formatOnline">Online / Usługa</label>
+                    </div>
+                  </fieldset>
+
+                  <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-primary">Zastosuj</button>
+                    <button type="reset" class="btn btn-outline-primary">Wyczyść filtry</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Siatka produktów -->
+        <section class="col-12 col-lg-9" aria-label="Lista produktów">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+            <p class="mb-0">Znaleziono <strong>6 produktów</strong></p>
+            <div class="d-flex align-items-center gap-2">
+              <label for="sortProducts" class="form-label mb-0 text-nowrap">Sortuj:</label>
+              <select id="sortProducts" class="form-select">
+                <option value="popularnosc" selected>Popularność</option>
+                <option value="cena-rosnaco">Cena: od najniższej</option>
+                <option value="cena-malejaco">Cena: od najwyższej</option>
+                <option value="nazwa">Nazwa: A–Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card h-100">
+                <img src="img/blog-szelki.jpg" class="card-img-top shop-thumb" alt="Szelki guard spacerowe dla psa">
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="mb-2">
+                    <span class="badge shop-badge">Promocja</span>
+                  </div>
+                  <h3 class="h5 card-title">Szelki guard spacerowe</h3>
+                  <p class="mb-3">
+                    <strong class="h6 mb-0">129 zł</strong>
+                    <del class="small text-muted ms-1">159 zł</del>
+                  </p>
+                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card h-100">
+                <img src="img/blog-spacery.jpg" class="card-img-top shop-thumb" alt="Pakiet 5 spacerów z opiekunem">
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="mb-2">
+                    <span class="badge shop-badge">Usługa</span>
+                  </div>
+                  <h3 class="h5 card-title">Pakiet 5 spacerów (45 min)</h3>
+                  <p class="mb-3"><strong class="h6 mb-0">220 zł</strong></p>
+                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card h-100">
+                <img src="img/blog-wech.jpg" class="card-img-top shop-thumb" alt="Mata węchowa i przewodnik online">
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="mb-2">
+                    <span class="badge shop-badge">Kurs</span>
+                  </div>
+                  <h3 class="h5 card-title">Kurs: spacer węchowy online</h3>
+                  <p class="mb-3"><strong class="h6 mb-0">89 zł</strong></p>
+                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card h-100">
+                <img src="img/blog-deszcz.jpg" class="card-img-top shop-thumb" alt="Zestaw do czyszczenia łap po deszczu">
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="mb-2">
+                    <span class="badge shop-badge">Promocja</span>
+                  </div>
+                  <h3 class="h5 card-title">Zestaw łapy po deszczu</h3>
+                  <p class="mb-3">
+                    <strong class="h6 mb-0">65 zł</strong>
+                    <del class="small text-muted ms-1">79 zł</del>
+                  </p>
+                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card h-100">
+                <img src="img/blog-szelki.jpg" class="card-img-top shop-thumb" alt="Smycz przepinana 3 m z miękką taśmą">
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="mb-2">
+                    <span class="badge shop-badge">Nowość</span>
+                  </div>
+                  <h3 class="h5 card-title">Smycz przepinana 3 m</h3>
+                  <p class="mb-3"><strong class="h6 mb-0">99 zł</strong></p>
+                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card h-100">
+                <img src="img/blog-spacery.jpg" class="card-img-top shop-thumb" alt="Jednorazowy spacer zapoznawczy z opiekunem">
+                <div class="card-body d-flex flex-column p-4">
+                  <div class="mb-2">
+                    <span class="badge shop-badge">Usługa</span>
+                  </div>
+                  <h3 class="h5 card-title">Spacer zapoznawczy (30 min)</h3>
+                  <p class="mb-3"><strong class="h6 mb-0">49 zł</strong></p>
+                  <a class="btn btn-outline-primary mt-auto" href="produkt.html">Zobacz szczegóły</a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <nav aria-label="Paginacja produktów" class="mt-5">
+            <ul class="pagination justify-content-center shop-pagination mb-0">
+              <li class="page-item disabled">
+                <a class="page-link" href="sklep.html" tabindex="-1" aria-disabled="true" aria-label="Poprzednia strona">&laquo;</a>
+              </li>
+              <li class="page-item active" aria-current="page">
+                <a class="page-link" href="sklep.html">1</a>
+              </li>
+              <li class="page-item">
+                <a class="page-link" href="sklep.html">2</a>
+              </li>
+              <li class="page-item">
+                <a class="page-link" href="sklep.html" aria-label="Następna strona">&raquo;</a>
+              </li>
+            </ul>
+          </nav>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <p class="mb-0">© 2026 PupilCare</p>
+      <div class="d-flex flex-wrap gap-3">
+        <a href="sklep.html">Sklep</a>
+        <a href="blog.html">Blog</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="polityka-prywatnosci.html">Polityka prywatności</a>
       </div>
     </div>
   </footer>
