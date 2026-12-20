@@ -210,6 +210,12 @@ aside .card {
   justify-content: center;
 }
 
+.nav-tabs .nav-link { color: var(--pupilcare-text); }
+.nav-tabs .nav-link:hover,
+.nav-tabs .nav-link:focus-visible { color: var(--pupilcare-primary); border-color: transparent; }
+.nav-tabs .nav-link.active { color: var(--pupilcare-primary); font-weight: 600; }
+
+
 .shop-nav-badge {
   background-color: var(--pupilcare-secondary);
   color: var(--pupilcare-text);
